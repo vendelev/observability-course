@@ -1,0 +1,14 @@
+1. про формат logfmt
+https://betterstack.com/community/guides/logging/logfmt/
+
+2. лучшие практики логирования
+https://betterstack.com/community/guides/logging/logging-best-practices/
+
+3. про возможности настройки slog
+https://betterstack.com/community/guides/logging/logging-in-go/
+
+4. https://stripe.com/blog/canonical-log-lines
+https://stripe.com/blog/canonical-log-lines
+
+
+https://balun-team.yonote.ru/share/064d75d2-6b6f-42de-80fd-a191af4b1b58/doc/domashnee-zadanie-5-3KG1bWlwTI

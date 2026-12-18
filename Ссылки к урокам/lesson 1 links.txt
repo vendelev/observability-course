@@ -1,0 +1,13 @@
+https://balun-team.yonote.ru/share/a0db0e0f-76c8-41a3-8e79-5928ffa739dc/doc/domashnee-zadanie-1-FnKmgpt80L
+
+
+1. Множество паттернов построения микросервисных архитектур
+https://microservices.io/patterns/microservices.html
+
+2. Summary по тому, что такое observability
+https://habr.com/ru/companies/selectel/articles/885890/
+
+3. Размышления на тему, как сложно строить observable систему. 
+https://learning.oreilly.com/library/view/observability-engineering/9781492076438/
+
+Можно и нужно начать читать параллельно, если тема observability новая, но не стоит ожидать глубокого технического погружения в нюансы построения сложных систем. Книга хороша как вводный материал в то, с чем придется столкнуться при построении observable систем, включая внедрение новых инструментов на уровне убеждения бизнеса, что это нужно. Но не подойдет как технический гайд, как все построить.

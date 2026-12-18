@@ -1,0 +1,7 @@
+1. https://habr.com/en/companies/bercut/articles/761080/
+
+2. https://samber.github.io/awesome-prometheus-alerts/rules.html
+
+3.https://grafana.com/blog/2021/06/14/the-new-unified-alerting-system-for-grafana-everything-you-need-to-know/
+
+https://balun-team.yonote.ru/share/4ebb2e95-897a-4d20-b756-3b51712964e3/doc/domashnee-zadanie-8-WpmuGhwBGb

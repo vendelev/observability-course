@@ -1,0 +1,10 @@
+https://balun-team.yonote.ru/share/5352e95d-d80d-4047-a785-2a0397298225/doc/domashnee-zadanie-3-JWzYWMiB4y
+
+
+1. https://prometheus.io/docs/prometheus/latest/federation/
+
+2. https://grafana.com/docs/mimir/latest/get-started/about-grafana-mimir-architecture/
+
+3. про выбор (или невыбор) инструментов.
+
+https://habr.com/en/companies/sberbank/articles/854046/

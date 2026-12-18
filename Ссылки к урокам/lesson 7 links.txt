@@ -1,0 +1,11 @@
+1. настройка клиентов для отправки профилей
+https://grafana.com/docs/pyroscope/latest/configure-client/
+
+2. настройка eBPF profiler с grafana alloy
+https://grafana.com/docs/pyroscope/latest/configure-client/grafana-alloy/ebpf/setup-linux/
+
+3. настройка traces to profiles
+https://grafana.com/docs/pyroscope/latest/view-and-analyze-profile-data/traces-to-profiles
+
+4. prometheus service discovery (и остальная конфигурация)
+https://prometheus.io/docs/prometheus/latest/configuration/configuration/

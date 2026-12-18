@@ -1,0 +1,10 @@
+https://balun-team.yonote.ru/share/eef935d1-b75d-4aa1-b40e-e220037ce378/doc/domashnee-zadanie-2-YSxaXxMnAp
+
+1. шпаргалка по языку PromQL
+https://promlabs.com/promql-cheat-sheet/
+
+2. объяснение гистограм
+https://www.youtube.com/watch?v=yYbXak-1hew
+
+3. лучшие практики от создателей prometheus (внутри несколько разделов, ссылка только на первый)
+https://prometheus.io/docs/practices/naming/

@@ -1,0 +1,10 @@
+1. демо проект, демонстрирующий возможности инструментирования opentelemetry для большого кол-ва языков
+https://opentelemetry.io/docs/demo/
+
+2. книга, после которой opentelemetry будет максимально понятен
+https://learning.oreilly.com/library/view/mastering-opentelemetry-and/9781394253128/
+
+3. важно прочитать для понимания нюансов tail sampling
+https://opentelemetry.io/blog/2022/tail-sampling/
+
+https://balun-team.yonote.ru/share/14ae0451-0f46-4548-bf7c-89330acc4b53/doc/domashnee-zadanie-6-3EnDXFa6IA
